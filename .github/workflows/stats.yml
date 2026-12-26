@@ -4,6 +4,11 @@ on:
   schedule:
     # Run daily at 02:35 UTC (staggered after snake.yml to avoid push contention)
     - cron: "35 2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/stats.yml"
+      - "scripts/generate_profile_svgs.py"
   workflow_dispatch:
 
 permissions:
@@ -21,7 +26,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
         uses: actions/setup-python@v5

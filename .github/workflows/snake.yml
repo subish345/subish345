@@ -4,6 +4,10 @@ on:
   schedule:
     # Run daily at 02:15 UTC (staggered before stats.yml to avoid push contention)
     - cron: "15 2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
   workflow_dispatch:
 
 permissions:
@@ -21,7 +25,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Ensure output directory exists
         run: mkdir -p assets/generated

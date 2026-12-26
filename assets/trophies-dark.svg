@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-labelledby="trophies-dark-title trophies-dark-desc">
+  <title id="trophies-dark-title">S.P. Subish — Verified Milestone Badges</title>
+  <desc id="trophies-dark-desc">Six honest pixel-art engineering milestone badges: SIH26174 Ground Demo, 15+ Public Repos, Python + Rust Hybrid, Multi-Domain Builder, Offline-First Edge AI, and Active Releases v1.1.0 / v0.4.2.</desc>
+  <defs>
+    <linearGradient id="bg-panel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="bar-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="bar-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="bar-mix" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <radialGradient id="icon-halo-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="icon-halo-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+    <style><![CDATA[
+      .sans {
+        font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .twinkle {
+        animation: tw 3.4s ease-in-out infinite;
+      }
+      .tw-2 { animation-delay: 0.9s; }
+      .tw-3 { animation-delay: 1.8s; }
+      @keyframes tw {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .twinkle { animation: none !important; opacity: 1 !important; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Container surface -->
+  <rect x="0.75" y="0.75" width="1198.5" height="208.5" rx="14" fill="url(#bg-panel)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Header bar -->
+  <g transform="translate(26, 15)" shape-rendering="crispEdges">
+    <rect x="0" y="1" width="10" height="2" fill="#22D3EE" />
+    <rect x="1" y="3" width="8" height="4" fill="#22D3EE" />
+    <rect x="3" y="7" width="4" height="3" fill="#A855F7" />
+    <rect x="1" y="10" width="8" height="2" fill="#A855F7" />
+  </g>
+  <text x="44" y="27" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.08em" fill="#E2E8F0">VERIFIED MILESTONES</text>
+  <text x="1174" y="27" text-anchor="end" class="mono" font-size="10.5" fill="#94A3B8">REAL BUILDS &amp; TAGS · @subish345</text>
+
+  <!-- Card 1: SIH26174 Ground Demo (x=26, w=178) -->
+  <g transform="translate(26, 42)">
+    <rect x="0" y="0" width="178" height="152" rx="12" fill="#111827" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.2" />
+    <rect x="10" y="0" width="158" height="4" rx="2" fill="url(#bar-mix)" />
+    <circle cx="89" cy="43" r="32" fill="url(#icon-halo-cyan)" />
+    <rect class="twinkle" x="158" y="12" width="4" height="4" fill="#22D3EE" shape-rendering="crispEdges" />
+    <!-- Pixel Trophy Icon (11x11 at 4px scale -> 44x44) -->
+    <g transform="translate(67, 20) scale(4)" shape-rendering="crispEdges">
+      <rect x="2" y="1" width="7" height="1" fill="#67E8F9" />
+      <rect x="0" y="2" width="2" height="2" fill="#22D3EE" />
+      <rect x="9" y="2" width="2" height="2" fill="#22D3EE" />
+      <rect x="1" y="4" width="1" height="1" fill="#22D3EE" />
+      <rect x="9" y="4" width="1" height="1" fill="#22D3EE" />
+      <rect x="2" y="2" width="7" height="4" fill="#22D3EE" />
+      <rect x="3" y="3" width="1" height="2" fill="#E0F2FE" />
+      <rect x="5" y="3" width="1" height="1" fill="#A855F7" />
+      <rect x="3" y="6" width="5" height="1" fill="#0891B2" />
+      <rect x="4" y="7" width="3" height="2" fill="#818CF8" />
+      <rect x="2" y="9" width="7" height="2" fill="#A855F7" />
+      <rect x="3" y="9" width="5" height="1" fill="#D8B4FE" />
+    </g>
+    <text x="89" y="88" text-anchor="middle" class="sans" font-size="14.5" font-weight="800" fill="#F8FAFC">SIH26174</text>
+    <text x="89" y="106" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Ground Demo</text>
+    <rect x="23" y="118" width="132" height="22" rx="11" fill="#083344" fill-opacity="0.7" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1" />
+    <text x="89" y="132.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.05em" fill="#67E8F9">ASTRA · ORBITA</text>
+  </g>
+
+  <!-- Card 2: 15+ Public Repos (x=220, w=178) -->
+  <g transform="translate(220, 42)">
+    <rect x="0" y="0" width="178" height="152" rx="12" fill="#111827" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.2" />
+    <rect x="10" y="0" width="158" height="4" rx="2" fill="url(#bar-cyan)" />
+    <circle cx="89" cy="43" r="32" fill="url(#icon-halo-cyan)" />
+    <rect class="twinkle tw-2" x="158" y="12" width="4" height="4" fill="#67E8F9" shape-rendering="crispEdges" />
+    <!-- Pixel Repo Cube Icon -->
+    <g transform="translate(67, 20) scale(4)" shape-rendering="crispEdges">
+      <rect x="3" y="1" width="5" height="1" fill="#67E8F9" />
+      <rect x="1" y="2" width="9" height="2" fill="#22D3EE" />
+      <rect x="1" y="4" width="9" height="6" fill="#0E7490" />
+      <rect x="2" y="5" width="7" height="4" fill="#0B1120" />
+      <rect x="3" y="6" width="1" height="2" fill="#22D3EE" />
+      <rect x="5" y="6" width="3" height="1" fill="#E0F2FE" />
+      <rect x="5" y="8" width="2" height="1" fill="#A855F7" />
+      <rect x="2" y="10" width="7" height="1" fill="#22D3EE" />
+    </g>
+    <text x="89" y="88" text-anchor="middle" class="sans" font-size="14.5" font-weight="800" fill="#F8FAFC">15+ Public Repos</text>
+    <text x="89" y="106" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Open-Source Shipper</text>
+    <rect x="23" y="118" width="132" height="22" rx="11" fill="#083344" fill-opacity="0.7" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1" />
+    <text x="89" y="132.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.05em" fill="#67E8F9">GITHUB ACTIVE</text>
+  </g>
+
+  <!-- Card 3: Python + Rust Hybrid (x=414, w=178) -->
+  <g transform="translate(414, 42)">
+    <rect x="0" y="0" width="178" height="152" rx="12" fill="#111827" stroke="#A855F7" stroke-opacity="0.32" stroke-width="1.2" />
+    <rect x="10" y="0" width="158" height="4" rx="2" fill="url(#bar-violet)" />
+    <circle cx="89" cy="43" r="32" fill="url(#icon-halo-violet)" />
+    <rect class="twinkle tw-3" x="158" y="12" width="4" height="4" fill="#A855F7" shape-rendering="crispEdges" />
+    <!-- Pixel Hybrid Bolt/Chip Icon -->
+    <g transform="translate(67, 20) scale(4)" shape-rendering="crispEdges">
+      <rect x="3" y="1" width="1" height="1" fill="#22D3EE" />
+      <rect x="5" y="1" width="1" height="1" fill="#818CF8" />
+      <rect x="7" y="1" width="1" height="1" fill="#A855F7" />
+      <rect x="1" y="3" width="1" height="1" fill="#22D3EE" />
+      <rect x="1" y="5" width="1" height="1" fill="#818CF8" />
+      <rect x="1" y="7" width="1" height="1" fill="#A855F7" />
+      <rect x="9" y="3" width="1" height="1" fill="#22D3EE" />
+      <rect x="9" y="5" width="1" height="1" fill="#818CF8" />
+      <rect x="9" y="7" width="1" height="1" fill="#A855F7" />
+      <rect x="2" y="2" width="7" height="7" fill="#334155" />
+      <rect x="3" y="3" width="5" height="5" fill="#0B1120" />
+      <rect x="5" y="3" width="2" height="2" fill="#22D3EE" />
+      <rect x="4" y="5" width="3" height="1" fill="#E0F2FE" />
+      <rect x="4" y="6" width="2" height="2" fill="#A855F7" />
+      <rect x="3" y="9" width="1" height="1" fill="#22D3EE" />
+      <rect x="5" y="9" width="1" height="1" fill="#818CF8" />
+      <rect x="7" y="9" width="1" height="1" fill="#A855F7" />
+    </g>
+    <text x="89" y="88" text-anchor="middle" class="sans" font-size="14.5" font-weight="800" fill="#F8FAFC">Python + Rust</text>
+    <text x="89" y="106" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Hybrid Engine</text>
+    <rect x="23" y="118" width="132" height="22" rx="11" fill="#1E1B4B" fill-opacity="0.72" stroke="#A855F7" stroke-opacity="0.48" stroke-width="1" />
+    <text x="89" y="132.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.05em" fill="#D8B4FE">PYO3 · MATURIN</text>
+  </g>
+
+  <!-- Card 4: Multi-Domain Builder (x=608, w=178) -->
+  <g transform="translate(608, 42)">
+    <rect x="0" y="0" width="178" height="152" rx="12" fill="#111827" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2" />
+    <rect x="10" y="0" width="158" height="4" rx="2" fill="url(#bar-mix)" />
+    <circle cx="89" cy="43" r="32" fill="url(#icon-halo-cyan)" />
+    <rect class="twinkle" x="158" y="12" width="4" height="4" fill="#38BDF8" shape-rendering="crispEdges" />
+    <!-- Pixel 2x2 Domain Grid Icon -->
+    <g transform="translate(67, 20) scale(4)" shape-rendering="crispEdges">
+      <rect x="1" y="1" width="4" height="4" fill="#22D3EE" />
+      <rect x="2" y="2" width="1" height="1" fill="#E0F2FE" />
+      <rect x="6" y="1" width="4" height="4" fill="#A855F7" />
+      <rect x="7" y="2" width="1" height="1" fill="#F3E8FF" />
+      <rect x="1" y="6" width="4" height="4" fill="#818CF8" />
+      <rect x="2" y="7" width="1" height="1" fill="#E0E7FF" />
+      <rect x="6" y="6" width="4" height="4" fill="#38BDF8" />
+      <rect x="7" y="7" width="1" height="1" fill="#E0F2FE" />
+      <rect x="5" y="5" width="1" height="1" fill="#F8FAFC" />
+    </g>
+    <text x="89" y="88" text-anchor="middle" class="sans" font-size="14.5" font-weight="800" fill="#F8FAFC">Multi-Domain</text>
+    <text x="89" y="106" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Builder</text>
+    <rect x="23" y="118" width="132" height="22" rx="11" fill="#083344" fill-opacity="0.7" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+    <text x="89" y="132.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.05em" fill="#BAE6FD">WEB · APP · AI</text>
+  </g>
+
+  <!-- Card 5: Offline-First Edge AI (x=802, w=178) -->
+  <g transform="translate(802, 42)">
+    <rect x="0" y="0" width="178" height="152" rx="12" fill="#111827" stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="1.2" />
+    <rect x="10" y="0" width="158" height="4" rx="2" fill="url(#bar-cyan)" />
+    <circle cx="89" cy="43" r="32" fill="url(#icon-halo-cyan)" />
+    <rect class="twinkle tw-2" x="158" y="12" width="4" height="4" fill="#2DD4BF" shape-rendering="crispEdges" />
+    <!-- Pixel Shield Icon -->
+    <g transform="translate(67, 20) scale(4)" shape-rendering="crispEdges">
+      <rect x="2" y="1" width="7" height="1" fill="#67E8F9" />
+      <rect x="1" y="2" width="9" height="4" fill="#22D3EE" />
+      <rect x="2" y="6" width="7" height="2" fill="#0D9488" />
+      <rect x="3" y="8" width="5" height="1" fill="#0891B2" />
+      <rect x="4" y="9" width="3" height="1" fill="#A855F7" />
+      <rect x="5" y="10" width="1" height="1" fill="#A855F7" />
+      <rect x="3" y="3" width="5" height="4" fill="#0B1120" />
+      <rect x="4" y="5" width="1" height="1" fill="#67E8F9" />
+      <rect x="5" y="6" width="1" height="1" fill="#67E8F9" />
+      <rect x="6" y="4" width="1" height="2" fill="#2DD4BF" />
+    </g>
+    <text x="89" y="88" text-anchor="middle" class="sans" font-size="14.5" font-weight="800" fill="#F8FAFC">Offline-First</text>
+    <text x="89" y="106" text-anchor="middle" class="sans" font-size="12" fill="#94A3B8">Edge AI</text>
+    <rect x="23" y="118" width="132" height="22" rx="11" fill="#042F2E" fill-opacity="0.72" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1" />
+    <text x="89" y="132.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.05em" fill="#99F6E4">ONNX · SQLITE</text>
+  </g>
+
+  <!-- Card 6: Active Releases v1.1.0 / v0.4.2 (x=996, w=178) -->
+  <g transform="translate(996, 42)">
+    <rect x="0" y="0" width="178" height="152" rx="12" fill="#111827" stroke="#A855F7" stroke-opacity="0.32" stroke-width="1.2" />
+    <rect x="10" y="0" width="158" height="4" rx="2" fill="url(#bar-violet)" />
+    <circle cx="89" cy="43" r="32" fill="url(#icon-halo-violet)" />
+    <rect class="twinkle tw-3" x="158" y="12" width="4" height="4" fill="#C084FC" shape-rendering="crispEdges" />
+    <!-- Pixel Release Rocket Icon -->
+    <g transform="translate(67, 20) scale(4)" shape-rendering="crispEdges">
+      <!-- Nose & body -->
+      <rect x="5" y="0" width="1" height="2" fill="#E0F2FE" />
+      <rect x="4" y="2" width="3" height="2" fill="#22D3EE" />
+      <rect x="3" y="4" width="5" height="4" fill="#A855F7" />
+      <rect x="4" y="4" width="1" height="3" fill="#D8B4FE" />
+      <!-- Window -->
+      <rect x="5" y="4" width="1" height="1" fill="#E0F2FE" />
+      <!-- Side fins -->
+      <rect x="2" y="6" width="1" height="2" fill="#22D3EE" />
+      <rect x="8" y="6" width="1" height="2" fill="#22D3EE" />
+      <rect x="1" y="7" width="1" height="1" fill="#0891B2" />
+      <rect x="9" y="7" width="1" height="1" fill="#0891B2" />
+      <!-- Nozzle & flame -->
+      <rect x="4" y="8" width="3" height="1" fill="#64748B" />
+      <rect x="4" y="9" width="3" height="1" fill="#22D3EE" />
+      <rect x="5" y="10" width="1" height="1" fill="#E0F2FE" />
+    </g>
+    <text x="89" y="88" text-anchor="middle" class="sans" font-size="14.5" font-weight="800" fill="#F8FAFC">Active Releases</text>
+    <text x="89" y="106" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#C084FC">v1.1.0 / v0.4.2</text>
+    <rect x="23" y="118" width="132" height="22" rx="11" fill="#1E1B4B" fill-opacity="0.72" stroke="#A855F7" stroke-opacity="0.48" stroke-width="1" />
+    <text x="89" y="132.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.05em" fill="#E9D5FF">SHIPPED TAGS</text>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+preview.html
+assets/avatar-photo-*
+__pycache__/
+*.pyc
+.DS_Store

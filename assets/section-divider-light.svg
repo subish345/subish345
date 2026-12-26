@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-left-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0" />
+      <stop offset="65%" stop-color="#0891B2" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="div-right-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.85" />
+      <stop offset="35%" stop-color="#7C3AED" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="shimmer-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="line-clip-l">
+      <rect x="40" y="10" width="526" height="4" />
+      <rect x="634" y="10" width="526" height="4" />
+    </clipPath>
+    <style><![CDATA[
+      .shimmer {
+        animation: sweep 5.5s ease-in-out infinite;
+      }
+      @keyframes sweep {
+        0%   { transform: translateX(-260px); opacity: 0; }
+        20%  { opacity: 0.85; }
+        80%  { opacity: 0.85; }
+        100% { transform: translateX(1260px); opacity: 0; }
+      }
+      .core-pulse {
+        animation: coreGlow 2.8s ease-in-out infinite;
+      }
+      @keyframes coreGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .shimmer, .core-pulse { animation: none !important; }
+        .shimmer { opacity: 0 !important; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Subtle outer wings -->
+  <rect x="40" y="11" width="526" height="2" rx="1" fill="url(#div-left-l)" />
+  <rect x="634" y="11" width="526" height="2" rx="1" fill="url(#div-right-l)" />
+
+  <!-- Animated shimmer pulse across both wings -->
+  <g clip-path="url(#line-clip-l)">
+    <rect class="shimmer" x="0" y="10.5" width="180" height="3" fill="url(#shimmer-l)" />
+  </g>
+
+  <!-- Flanking pixel ticks & crisp pixel-diamond centerpiece -->
+  <g shape-rendering="crispEdges">
+    <rect x="572" y="10" width="4" height="4" fill="#0891B2" opacity="0.6" />
+    <rect x="580" y="10" width="4" height="4" fill="#0891B2" opacity="0.9" />
+
+    <!-- Pixel Diamond (centered at x=600, y=12) -->
+    <rect x="598" y="2" width="4" height="4" fill="#0891B2" />
+    <rect x="594" y="6" width="4" height="4" fill="#0891B2" opacity="0.85" />
+    <rect x="602" y="6" width="4" height="4" fill="#7C3AED" opacity="0.85" />
+    <rect x="590" y="10" width="4" height="4" fill="#0891B2" />
+    <rect class="core-pulse" x="598" y="10" width="4" height="4" fill="#0F172A" />
+    <rect x="606" y="10" width="4" height="4" fill="#7C3AED" />
+    <rect x="594" y="14" width="4" height="4" fill="#0891B2" opacity="0.85" />
+    <rect x="602" y="14" width="4" height="4" fill="#7C3AED" opacity="0.85" />
+    <rect x="598" y="18" width="4" height="4" fill="#7C3AED" />
+
+    <rect x="616" y="10" width="4" height="4" fill="#7C3AED" opacity="0.9" />
+    <rect x="624" y="10" width="4" height="4" fill="#7C3AED" opacity="0.6" />
+  </g>
+</svg>

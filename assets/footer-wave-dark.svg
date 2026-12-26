@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-labelledby="footer-dark-title">
+  <title id="footer-dark-title">Crafted with code &amp; curiosity · S.P. Subish</title>
+  <defs>
+    <linearGradient id="wave-back-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="wave-mid-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.54" />
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.54" />
+    </linearGradient>
+    <linearGradient id="wave-front-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E7490" />
+      <stop offset="52%" stop-color="#4338CA" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+    <linearGradient id="crest-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.85" />
+    </linearGradient>
+    <clipPath id="footer-clip-d">
+      <rect x="0" y="0" width="1200" height="120" rx="12" />
+    </clipPath>
+    <style><![CDATA[
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .wave-slow { animation: slideLeft 18s linear infinite; }
+      .wave-mid  { animation: slideRight 14s linear infinite; }
+      .wave-front{ animation: slideLeft 22s linear infinite; }
+      @keyframes slideLeft {
+        0%   { transform: translateX(0); }
+        100% { transform: translateX(-1200px); }
+      }
+      @keyframes slideRight {
+        0%   { transform: translateX(-1200px); }
+        100% { transform: translateX(0); }
+      }
+      .star {
+        animation: twinkle 3.6s ease-in-out infinite;
+      }
+      .s2 { animation-delay: 1.1s; }
+      .s3 { animation-delay: 2.2s; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.2; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave-slow, .wave-mid, .wave-front, .star { animation: none !important; }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#footer-clip-d)">
+    <!-- Subtle pixel starfield sky -->
+    <g shape-rendering="crispEdges">
+      <rect class="star" x="72" y="18" width="3" height="3" fill="#22D3EE" />
+      <rect class="star s2" x="184" y="32" width="2" height="2" fill="#E0F2FE" />
+      <rect class="star s3" x="290" y="14" width="3" height="3" fill="#A855F7" />
+      <rect class="star" x="412" y="28" width="2" height="2" fill="#67E8F9" />
+      <rect class="star s2" x="518" y="16" width="3" height="3" fill="#C084FC" />
+      <!-- Mini pixel cross star -->
+      <rect class="star s3" x="600" y="10" width="2" height="8" fill="#67E8F9" />
+      <rect class="star s3" x="597" y="13" width="8" height="2" fill="#67E8F9" />
+      <rect class="star" x="712" y="20" width="3" height="3" fill="#A855F7" />
+      <rect class="star s2" x="828" y="30" width="2" height="2" fill="#E0F2FE" />
+      <rect class="star s3" x="936" y="14" width="3" height="3" fill="#22D3EE" />
+      <rect class="star" x="1048" y="26" width="2" height="2" fill="#C084FC" />
+      <rect class="star s2" x="1136" y="16" width="3" height="3" fill="#67E8F9" />
+      <rect class="star s3" x="148" y="20" width="2" height="6" fill="#A855F7" opacity="0.8" />
+      <rect class="star s3" x="146" y="22" width="6" height="2" fill="#A855F7" opacity="0.8" />
+      <rect class="star s2" x="988" y="22" width="2" height="6" fill="#22D3EE" opacity="0.8" />
+      <rect class="star s2" x="986" y="24" width="6" height="2" fill="#22D3EE" opacity="0.8" />
+    </g>
+
+    <!-- Back wave (period 1200, C1 continuous) -->
+    <g class="wave-slow">
+      <path d="M0,52 C200,24 400,78 600,52 C800,24 1000,78 1200,52 C1400,24 1600,78 1800,52 C2000,24 2200,78 2400,52 L2400,120 L0,120 Z" fill="url(#wave-back-d)" />
+    </g>
+
+    <!-- Mid wave (period 600, C1 continuous) -->
+    <g class="wave-mid">
+      <path d="M0,66 C100,44 200,44 300,66 C400,88 500,88 600,66 C700,44 800,44 900,66 C1000,88 1100,88 1200,66 C1300,44 1400,44 1500,66 C1600,88 1700,88 1800,66 C1900,44 2000,44 2100,66 C2200,88 2300,88 2400,66 L2400,120 L0,120 Z" fill="url(#wave-mid-d)" />
+      <path d="M0,66 C100,44 200,44 300,66 C400,88 500,88 600,66 C700,44 800,44 900,66 C1000,88 1100,88 1200,66 C1300,44 1400,44 1500,66 C1600,88 1700,88 1800,66 C1900,44 2000,44 2100,66 C2200,88 2300,88 2400,66" fill="none" stroke="url(#crest-d)" stroke-opacity="0.4" stroke-width="1.2" />
+    </g>
+
+    <!-- Front wave (period 1200, rich contrast band for closing line) -->
+    <g class="wave-front">
+      <path d="M0,74 C200,60 400,86 600,74 C800,60 1000,86 1200,74 C1400,60 1600,86 1800,74 C2000,60 2200,86 2400,74 L2400,120 L0,120 Z" fill="url(#wave-front-d)" />
+      <path d="M0,74 C200,60 400,86 600,74 C800,60 1000,86 1200,74 C1400,60 1600,86 1800,74 C2000,60 2200,86 2400,74" fill="none" stroke="url(#crest-d)" stroke-width="1.8" />
+    </g>
+
+    <!-- Clean closing line -->
+    <text x="600" y="102" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" letter-spacing="0.04em" fill="#F8FAFC">Crafted with code &amp; curiosity · S.P. Subish</text>
+  </g>
+</svg>

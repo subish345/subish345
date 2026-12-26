@@ -1,0 +1,383 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
+  <title id="hero-dark-title">S.P. Subish — Software &amp; Systems Engineer</title>
+  <desc id="hero-dark-desc">Hero banner for @subish345 highlighting Web, Desktop, Android, and Applied AI engineering with a pixel-art cyber terminal mascot.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111022" />
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="84%" cy="72%" r="46%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-bot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#A855F7" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="58%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+    <linearGradient id="term-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.72" />
+      <stop offset="52%" stop-color="#6366F1" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="headline-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="55%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="orbit-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.75" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.065" stroke-width="1" />
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="340" rx="16" />
+    </clipPath>
+    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+    <filter id="neon-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style><![CDATA[
+      .sans {
+        font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .type-line {
+        opacity: 0;
+        clip-path: inset(0 100% 0 0);
+        animation-duration: 16s;
+        animation-iteration-count: infinite;
+        animation-timing-function: steps(26, end);
+      }
+      .type-1 {
+        opacity: 1;
+        clip-path: inset(0 0% 0 0);
+        animation-name: type1;
+      }
+      .type-2 { animation-name: type2; }
+      .type-3 { animation-name: type3; }
+      .type-4 { animation-name: type4; }
+      @keyframes type1 {
+        0%, 19%   { clip-path: inset(0 0% 0 0); opacity: 1; }
+        23.5%     { clip-path: inset(0 100% 0 0); opacity: 1; }
+        24.5%, 94%{ clip-path: inset(0 100% 0 0); opacity: 0; }
+        95%       { clip-path: inset(0 100% 0 0); opacity: 1; }
+        99%, 100% { clip-path: inset(0 0% 0 0); opacity: 1; }
+      }
+      @keyframes type2 {
+        0%, 24.5% { clip-path: inset(0 100% 0 0); opacity: 0; }
+        25%       { clip-path: inset(0 100% 0 0); opacity: 1; }
+        31%, 44%  { clip-path: inset(0 0% 0 0); opacity: 1; }
+        48.5%     { clip-path: inset(0 100% 0 0); opacity: 1; }
+        49.5%,100%{ clip-path: inset(0 100% 0 0); opacity: 0; }
+      }
+      @keyframes type3 {
+        0%, 49.5% { clip-path: inset(0 100% 0 0); opacity: 0; }
+        50%       { clip-path: inset(0 100% 0 0); opacity: 1; }
+        56%, 69%  { clip-path: inset(0 0% 0 0); opacity: 1; }
+        73.5%     { clip-path: inset(0 100% 0 0); opacity: 1; }
+        74.5%,100%{ clip-path: inset(0 100% 0 0); opacity: 0; }
+      }
+      @keyframes type4 {
+        0%, 74.5% { clip-path: inset(0 100% 0 0); opacity: 0; }
+        75%       { clip-path: inset(0 100% 0 0); opacity: 1; }
+        81%, 91%  { clip-path: inset(0 0% 0 0); opacity: 1; }
+        94.5%     { clip-path: inset(0 100% 0 0); opacity: 1; }
+        95.5%,100%{ clip-path: inset(0 100% 0 0); opacity: 0; }
+      }
+      .cursor-blink {
+        animation: blink 1s steps(1, end) infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.12; }
+      }
+      .bot-float {
+        animation: floatY 4.5s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      .bot-shadow {
+        animation: shadowPulse 4.5s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      @keyframes shadowPulse {
+        0%, 100% { transform: scaleX(1); opacity: 0.55; }
+        50% { transform: scaleX(0.84); opacity: 0.34; }
+      }
+      .bot-eyes {
+        animation: eyeBlink 5.4s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      @keyframes eyeBlink {
+        0%, 91%, 100% { transform: scaleY(1); }
+        94% { transform: scaleY(0.12); }
+      }
+      .pulse-dot {
+        animation: pulseGlow 2.4s ease-in-out infinite;
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .pulse-ring {
+        animation: ringPing 2.4s ease-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      @keyframes ringPing {
+        0% { transform: scale(1); opacity: 0.7; }
+        80%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+      .spark {
+        animation: sparkTwinkle 3.2s ease-in-out infinite;
+      }
+      .spark-d { animation-delay: 1.4s; }
+      .spark-d2 { animation-delay: 0.7s; }
+      @keyframes sparkTwinkle {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.25; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .type-line, .cursor-blink, .bot-float, .bot-shadow, .bot-eyes, .pulse-dot, .pulse-ring, .spark {
+          animation: none !important;
+        }
+        .pulse-ring { opacity: 0 !important; }
+        .type-1 { opacity: 1 !important; clip-path: inset(0 0% 0 0) !important; }
+        .type-2, .type-3, .type-4 { opacity: 0 !important; }
+        .cursor-blink { opacity: 1 !important; }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Background layers -->
+    <rect width="1200" height="340" fill="url(#bg-grad)" />
+    <rect width="1200" height="340" fill="url(#grid)" />
+    <rect width="1200" height="340" fill="url(#glow-cyan)" />
+    <rect width="1200" height="340" fill="url(#glow-violet)" />
+
+    <!-- Subtle top hairline glow -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-line)" opacity="0.7" />
+
+    <!-- Glowing corner frame brackets & pixel accents -->
+    <g fill="none" stroke-width="2" stroke-linecap="square" filter="url(#neon-glow)" opacity="0.88">
+      <path d="M16 42 L16 16 L42 16" stroke="#22D3EE" />
+      <path d="M1158 16 L1184 16 L1184 42" stroke="#A855F7" />
+      <path d="M16 298 L16 324 L42 324" stroke="#22D3EE" opacity="0.72" />
+      <path d="M1158 324 L1184 324 L1184 298" stroke="#A855F7" />
+    </g>
+    <g shape-rendering="crispEdges" opacity="0.9">
+      <rect x="24" y="24" width="5" height="5" fill="#22D3EE" />
+      <rect x="33" y="24" width="4" height="4" fill="#67E8F9" opacity="0.55" />
+      <rect x="24" y="33" width="4" height="4" fill="#67E8F9" opacity="0.55" />
+      <rect x="1171" y="311" width="5" height="5" fill="#A855F7" />
+      <rect x="1162" y="312" width="4" height="4" fill="#D8B4FE" opacity="0.55" />
+      <rect x="1172" y="302" width="4" height="4" fill="#D8B4FE" opacity="0.55" />
+      <rect x="1171" y="24" width="5" height="5" fill="#A855F7" opacity="0.6" />
+      <rect x="24" y="311" width="5" height="5" fill="#22D3EE" opacity="0.6" />
+    </g>
+
+    <!-- Left Content Column -->
+    <!-- Top status badge -->
+    <g transform="translate(64, 42)">
+      <rect x="0" y="0" width="322" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="1.1" />
+      <circle class="pulse-ring" cx="17" cy="14" r="4" fill="none" stroke="#22D3EE" stroke-width="1.5" />
+      <circle class="pulse-dot" cx="17" cy="14" r="4" fill="#22D3EE" filter="url(#neon-glow)" />
+      <text x="30" y="18" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#A5F3FC">OPEN TO REMOTE  ·  KANYAKUMARI, INDIA</text>
+    </g>
+
+    <!-- >_ Terminal Cue Emblem (echoing portfolio favicon) -->
+    <g transform="translate(64, 92)">
+      <rect x="0" y="0" width="62" height="62" rx="14" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5" />
+      <rect x="4" y="4" width="54" height="54" rx="10" fill="none" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1" />
+      <path d="M17 21 L29 31 L17 41" fill="none" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+      <line class="cursor-blink" x1="33" y1="41" x2="46" y2="41" stroke="#22D3EE" stroke-width="4.5" stroke-linecap="round" />
+    </g>
+
+    <!-- Display Name + Handle -->
+    <text x="146" y="140" class="sans" font-size="54" font-weight="800" letter-spacing="-0.025em" fill="url(#name-grad)">S.P. Subish</text>
+    <g transform="translate(460, 108)">
+      <rect x="0" y="0" width="128" height="30" rx="8" fill="#1E1B4B" fill-opacity="0.72" stroke="#A855F7" stroke-opacity="0.52" stroke-width="1" />
+      <text x="64" y="20" text-anchor="middle" class="mono" font-size="14" font-weight="600" fill="#E9D5FF">@subish345</text>
+    </g>
+
+    <!-- Headline -->
+    <text x="66" y="191" class="sans" font-size="26" font-weight="700" letter-spacing="-0.01em" fill="url(#headline-grad)">Software &amp; Systems Engineer</text>
+
+    <!-- Animated Typing Terminal Bar -->
+    <g transform="translate(64, 212)">
+      <rect x="0" y="0" width="600" height="42" rx="10" fill="#090F1D" fill-opacity="0.94" stroke="url(#term-border)" stroke-width="1.35" />
+      <rect x="0" y="0" width="4" height="42" rx="2" fill="url(#accent-line)" filter="url(#neon-glow)" />
+      <text x="20" y="26" class="mono" font-size="15.5" font-weight="700" fill="#22D3EE">&gt;_</text>
+      <g transform="translate(52, 0)">
+        <text x="0" y="26" class="mono type-line type-1" font-size="15.5" fill="#F1F5F9">Web Apps · React 19, TypeScript &amp; Tailwind</text>
+        <text x="0" y="26" class="mono type-line type-2" font-size="15.5" fill="#F1F5F9">Desktop Tools · Tauri 2, Rust &amp; PySide6</text>
+        <text x="0" y="26" class="mono type-line type-3" font-size="15.5" fill="#F1F5F9">Android · Local-First Kotlin &amp; Gradle</text>
+        <text x="0" y="26" class="mono type-line type-4" font-size="15.5" fill="#F1F5F9">Applied AI · Offline Edge, Vision &amp; Python</text>
+      </g>
+      <rect class="cursor-blink" x="572" y="12" width="10" height="18" rx="1.5" fill="#C084FC" filter="url(#neon-glow)" />
+    </g>
+
+    <!-- Domain Pills + College Tag -->
+    <g transform="translate(64, 274)">
+      <rect x="0" y="0" width="62" height="26" rx="6" fill="#083344" fill-opacity="0.65" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1" />
+      <text x="31" y="17" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#67E8F9">WEB</text>
+
+      <rect x="72" y="0" width="84" height="26" rx="6" fill="#1E1B4B" fill-opacity="0.65" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1" />
+      <text x="114" y="17" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#D8B4FE">DESKTOP</text>
+
+      <rect x="166" y="0" width="84" height="26" rx="6" fill="#083344" fill-opacity="0.65" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1" />
+      <text x="208" y="17" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#67E8F9">ANDROID</text>
+
+      <rect x="260" y="0" width="102" height="26" rx="6" fill="#1E1B4B" fill-opacity="0.65" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1" />
+      <text x="311" y="17" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#D8B4FE">APPLIED AI</text>
+
+      <text x="382" y="17" class="mono" font-size="11.5" fill="#94A3B8">B.E. CSE · SXCCE  ·  Python · TS · Rust</text>
+    </g>
+
+    <!-- Right Zone: Pixel-Art Cyber Terminal Mascot -->
+    <g transform="translate(820, 0)">
+      <!-- Halo glow -->
+      <circle cx="166" cy="158" r="134" fill="url(#glow-bot)" />
+
+      <!-- Decorative layered orbital rings -->
+      <ellipse cx="166" cy="176" rx="142" ry="42" fill="none" stroke="url(#orbit-grad)" stroke-width="1.6" stroke-dasharray="6 6" transform="rotate(-11 166 176)" />
+      <ellipse cx="166" cy="176" rx="112" ry="28" fill="none" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1" transform="rotate(14 166 176)" />
+      <circle cx="48" cy="196" r="3.5" fill="#22D3EE" filter="url(#neon-glow)" />
+      <circle cx="288" cy="152" r="3.5" fill="#A855F7" filter="url(#neon-glow)" />
+
+      <!-- Floating ambient pixel sparks -->
+      <g shape-rendering="crispEdges">
+        <rect class="spark" x="48" y="72" width="6" height="6" fill="#22D3EE" filter="url(#neon-glow)" />
+        <rect class="spark spark-d" x="282" y="64" width="8" height="8" fill="#A855F7" filter="url(#neon-glow)" />
+        <rect class="spark spark-d2" x="296" y="186" width="6" height="6" fill="#22D3EE" />
+        <rect class="spark" x="34" y="210" width="6" height="6" fill="#A855F7" />
+        <rect class="spark spark-d" x="62" y="128" width="4" height="4" fill="#67E8F9" />
+        <rect class="spark spark-d2" x="274" y="122" width="4" height="4" fill="#C084FC" />
+        <rect class="spark spark-d" x="80" y="54" width="2" height="8" fill="#67E8F9" opacity="0.85" />
+        <rect class="spark spark-d" x="77" y="57" width="8" height="2" fill="#67E8F9" opacity="0.85" />
+      </g>
+
+      <!-- Ground hover shadow -->
+      <g transform="translate(166, 258)">
+        <ellipse class="bot-shadow" cx="0" cy="0" rx="68" ry="10" fill="#22D3EE" opacity="0.28" filter="url(#soft-blur)" />
+      </g>
+
+      <!-- Pixel-Art Mascot Bot (outer wrapper handles CSS floatY so SVG translate/scale stays intact) -->
+      <g class="bot-float">
+      <g transform="translate(76, 56) scale(6)" shape-rendering="crispEdges">
+        <!-- Antenna -->
+        <rect class="pulse-dot" x="14" y="1" width="2" height="2" fill="#A855F7" />
+        <rect x="14" y="0" width="2" height="1" fill="#E9D5FF" opacity="0.85" />
+        <rect x="14" y="3" width="2" height="3" fill="#475569" />
+        <rect x="13" y="5" width="4" height="1" fill="#22D3EE" />
+
+        <!-- Side ear pods -->
+        <rect x="2" y="11" width="2" height="6" fill="#22D3EE" />
+        <rect x="26" y="11" width="2" height="6" fill="#A855F7" />
+        <rect x="1" y="13" width="1" height="2" fill="#67E8F9" />
+        <rect x="28" y="13" width="1" height="2" fill="#D8B4FE" />
+
+        <!-- Head shell (chamfered CRT frame) -->
+        <rect x="5" y="6" width="20" height="1" fill="#334155" />
+        <rect x="6" y="6" width="18" height="1" fill="#22D3EE" opacity="0.85" />
+        <rect x="4" y="7" width="22" height="14" fill="#1E293B" />
+        <rect x="5" y="21" width="20" height="1" fill="#334155" />
+        <!-- Bezel inner shadow highlight -->
+        <rect x="4" y="7" width="1" height="14" fill="#334155" />
+        <rect x="25" y="7" width="1" height="14" fill="#4C1D95" opacity="0.8" />
+
+        <!-- CRT Screen -->
+        <rect x="6" y="8" width="18" height="11" fill="#0B1120" />
+        <rect x="6" y="8" width="18" height="1" fill="#1E293B" />
+        <!-- Screen corner reflection -->
+        <rect x="7" y="9" width="2" height="1" fill="#22D3EE" opacity="0.35" />
+        <rect x="7" y="10" width="1" height="1" fill="#22D3EE" opacity="0.25" />
+
+        <!-- Expressive pixel eyes -->
+        <g class="bot-eyes">
+          <rect x="9" y="10" width="3" height="4" fill="#22D3EE" />
+          <rect x="18" y="10" width="3" height="4" fill="#22D3EE" />
+          <rect x="9" y="10" width="1" height="1" fill="#E0F2FE" />
+          <rect x="18" y="10" width="1" height="1" fill="#E0F2FE" />
+        </g>
+
+        <!-- Violet pixel cheek LEDs -->
+        <rect x="7" y="14" width="1" height="1" fill="#A855F7" opacity="0.8" />
+        <rect x="22" y="14" width="1" height="1" fill="#A855F7" opacity="0.8" />
+
+        <!-- Mini >_ glyph inside screen -->
+        <rect x="11" y="15" width="1" height="1" fill="#F8FAFC" />
+        <rect x="12" y="16" width="1" height="1" fill="#F8FAFC" />
+        <rect x="11" y="17" width="1" height="1" fill="#F8FAFC" />
+        <rect x="14" y="17" width="4" height="1" fill="#A855F7" />
+
+        <!-- Neck connectors -->
+        <rect x="11" y="22" width="2" height="1" fill="#475569" />
+        <rect x="17" y="22" width="2" height="1" fill="#475569" />
+
+        <!-- Compact body pod -->
+        <rect x="8" y="23" width="14" height="3" fill="#1E293B" />
+        <rect x="9" y="26" width="12" height="1" fill="#334155" />
+        <rect x="8" y="23" width="14" height="1" fill="#334155" />
+        <!-- Chest LEDs -->
+        <rect x="11" y="24" width="1" height="1" fill="#22D3EE" />
+        <rect x="14" y="24" width="2" height="1" fill="#67E8F9" />
+        <rect x="18" y="24" width="1" height="1" fill="#A855F7" />
+
+        <!-- Hover thruster glow pixels -->
+        <rect class="pulse-dot" x="10" y="28" width="2" height="1" fill="#22D3EE" opacity="0.85" />
+        <rect class="pulse-dot" x="18" y="28" width="2" height="1" fill="#A855F7" opacity="0.85" />
+        <rect x="11" y="29" width="1" height="1" fill="#22D3EE" opacity="0.4" />
+        <rect x="18" y="29" width="1" height="1" fill="#A855F7" opacity="0.4" />
+      </g>
+      </g>
+
+      <!-- Bottom readout chip under bot -->
+      <g transform="translate(73, 276)">
+        <rect x="0" y="0" width="186" height="26" rx="13" fill="#0B1120" fill-opacity="0.88" stroke="#334155" stroke-width="1" />
+        <circle class="pulse-dot" cx="16" cy="13" r="3" fill="#22D3EE" />
+        <text x="27" y="17" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.05em" fill="#CBD5E1">SYS: ONLINE · 15 REPOS</text>
+      </g>
+    </g>
+
+    <!-- Bottom neon bar & crisp border -->
+    <rect x="0" y="337" width="1200" height="3" fill="url(#accent-line)" opacity="0.9" />
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
+</svg>

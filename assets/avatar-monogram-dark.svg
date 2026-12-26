@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">S.P. Subish SPS Monogram Avatar (Dark)</title>
+  <desc id="desc">Circular-safe deep slate geometric neon SPS monogram with terminal prompt cue in electric cyan and violet.</desc>
+  <defs>
+    <radialGradient id="bg-grad" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#172338" />
+      <stop offset="56%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </radialGradient>
+
+    <radialGradient id="glow-cyan" cx="18%" cy="18%" r="54%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="84%" cy="82%" r="56%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="top-sheen" cx="50%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-grad" gradientUnits="userSpaceOnUse" x1="40" y1="60" x2="472" y2="452">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+
+    <linearGradient id="mono-grad" gradientUnits="userSpaceOnUse" x1="92" y1="168" x2="420" y2="300">
+      <stop offset="0%" stop-color="#00F5FF" />
+      <stop offset="32%" stop-color="#22D3EE" />
+      <stop offset="56%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+
+    <linearGradient id="rule-top-l" gradientUnits="userSpaceOnUse" x1="152" y1="118" x2="230" y2="118">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.58" />
+    </linearGradient>
+
+    <linearGradient id="rule-top-r" gradientUnits="userSpaceOnUse" x1="282" y1="118" x2="360" y2="118">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="rule-bot-l" gradientUnits="userSpaceOnUse" x1="122" y1="358" x2="188" y2="358">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.58" />
+    </linearGradient>
+
+    <linearGradient id="rule-bot-r" gradientUnits="userSpaceOnUse" x1="324" y1="358" x2="390" y2="358">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="inner-plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.56" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.76" />
+    </linearGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.35" fill="#94A3B8" fill-opacity="0.14" />
+    </pattern>
+
+    <clipPath id="inner-clip">
+      <circle cx="256" cy="256" r="206" />
+    </clipPath>
+
+    <filter id="neon-soft" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.45 0" result="soft" />
+      <feMerge>
+        <feMergeNode in="soft" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="cue-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4.5" result="blur" />
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.62 0" result="soft" />
+      <feMerge>
+        <feMergeNode in="soft" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed background (clean square and circular crop) -->
+  <rect width="512" height="512" fill="url(#bg-grad)" />
+  <rect width="512" height="512" fill="url(#glow-cyan)" />
+  <rect width="512" height="512" fill="url(#glow-violet)" />
+
+  <!-- Subtle inner plate, dot-matrix grid, and soft top sheen -->
+  <circle cx="256" cy="256" r="208" fill="url(#inner-plate)" />
+  <g clip-path="url(#inner-clip)">
+    <rect x="46" y="46" width="420" height="420" fill="url(#dot-grid)" />
+    <circle cx="256" cy="148" r="210" fill="url(#top-sheen)" />
+  </g>
+
+  <!-- Symmetrical concentric cyber rings (2 * pi * 232 = 1457.70) -->
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#1E293B" stroke-width="5" />
+  <circle cx="256" cy="256" r="232" fill="none" stroke="url(#accent-grad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="510 218.85" transform="rotate(-153 256 256)" />
+  <circle cx="256" cy="256" r="208" fill="none" stroke="#334155" stroke-opacity="0.72" stroke-width="2" />
+
+  <!-- Precision cardinal ticks -->
+  <g stroke-linecap="round" stroke-width="4">
+    <line x1="256" y1="36" x2="256" y2="54" stroke="#22D3EE" />
+    <line x1="256" y1="458" x2="256" y2="476" stroke="#A855F7" />
+    <line x1="36" y1="256" x2="54" y2="256" stroke="#22D3EE" stroke-opacity="0.82" />
+    <line x1="458" y1="256" x2="476" y2="256" stroke="#A855F7" stroke-opacity="0.82" />
+  </g>
+
+  <!-- Top symmetry accent: hairline rules + pixel diamond -->
+  <line x1="152" y1="118" x2="230" y2="118" stroke="url(#rule-top-l)" stroke-width="2" stroke-linecap="round" />
+  <line x1="282" y1="118" x2="360" y2="118" stroke="url(#rule-top-r)" stroke-width="2" stroke-linecap="round" />
+  <g filter="url(#cue-glow)">
+    <polygon points="256,105 269,118 256,131 243,118" fill="url(#accent-grad)" />
+    <polygon points="256,112 262,118 256,124 250,118" fill="#0F172A" />
+  </g>
+
+  <!-- Seamless geometric SPS monogram (pure paths, zero font dependency) -->
+  <g filter="url(#neon-soft)" fill="none" stroke="url(#mono-grad)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round">
+    <!-- S -->
+    <path d="M 167 174 L 125 174 A 22 22 0 0 0 103 196 L 103 212 A 22 22 0 0 0 125 234 L 151 234 A 22 22 0 0 1 173 256 L 173 272 A 22 22 0 0 1 151 294 L 109 294" />
+    <!-- P -->
+    <path d="M 221 294 L 221 174 L 260 174 A 31 31 0 0 1 260 236 L 221 236" />
+    <!-- S -->
+    <path d="M 403 174 L 361 174 A 22 22 0 0 0 339 196 L 339 212 A 22 22 0 0 0 361 234 L 387 234 A 22 22 0 0 1 409 256 L 409 272 A 22 22 0 0 1 387 294 L 345 294" />
+  </g>
+
+  <!-- Terminal prompt cue (inspired by portfolio favicon.svg) -->
+  <line x1="122" y1="358" x2="188" y2="358" stroke="url(#rule-bot-l)" stroke-width="2" stroke-linecap="round" />
+  <line x1="324" y1="358" x2="390" y2="358" stroke="url(#rule-bot-r)" stroke-width="2" stroke-linecap="round" />
+  <g>
+    <path d="M 213 340 L 239 358 L 213 376" fill="none" stroke="#F8FAFC" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="257.5" y="370.5" width="47" height="11" rx="5.5" fill="#22D3EE" filter="url(#cue-glow)" />
+  </g>
+
+  <!-- Subtle bottom micro-pixel triad -->
+  <g>
+    <rect x="236" y="410" width="8" height="8" rx="1.5" fill="#22D3EE" fill-opacity="0.62" />
+    <rect x="252" y="410" width="8" height="8" rx="1.5" fill="#818CF8" fill-opacity="0.88" />
+    <rect x="268" y="410" width="8" height="8" rx="1.5" fill="#A855F7" fill-opacity="0.62" />
+  </g>
+</svg>

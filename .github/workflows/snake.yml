@@ -1,0 +1,50 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    # Run daily at 02:15 UTC (staggered before stats.yml to avoid push contention)
+    - cron: "15 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-generated-assets
+  cancel-in-progress: false
+
+jobs:
+  generate-snake:
+    name: Build dark and light snake SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Ensure output directory exists
+        run: mkdir -p assets/generated
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/github-snake-dark.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#161b22,#2e1065,#581c87,#7e22ce,#a855f7
+            assets/generated/github-snake-light.svg?palette=github-light&color_snake=#7c3aed&color_dots=#ebedf0,#cffafe,#67e8f9,#22d3ee,#0891b2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated snake SVGs
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/generated/github-snake-dark.svg assets/generated/github-snake-light.svg
+          if git diff --cached --quiet; then
+            echo "No changes to snake SVGs."
+            exit 0
+          fi
+          git commit -m "chore: update contribution snake SVGs [skip ci]"
+          git push

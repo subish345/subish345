@@ -61,17 +61,17 @@
   <clipPath id="langs-dark-bar-clip"><rect x="24.0" y="66.0" width="447.0" height="12.0" rx="6"/></clipPath>
   <rect x="24.0" y="66.0" width="447.0" height="12.0" rx="6" fill="#1E293B"/>
   <g clip-path="url(#langs-dark-bar-clip)" class="anim-bar">
-    <rect x="24.00" y="66.0" width="216.35" height="12.0" fill="#3572A5"/>
-    <rect x="240.35" y="66.0" width="151.98" height="12.0" fill="#A97BFF"/>
-    <rect x="392.33" y="66.0" width="28.61" height="12.0" fill="#3178C6"/>
-    <rect x="420.94" y="66.0" width="26.82" height="12.0" fill="#E34C26"/>
-    <rect x="447.76" y="66.0" width="5.36" height="12.0" fill="#F1E05A"/>
+    <rect x="24.00" y="66.0" width="215.90" height="12.0" fill="#3572A5"/>
+    <rect x="239.90" y="66.0" width="151.98" height="12.0" fill="#A97BFF"/>
+    <rect x="391.88" y="66.0" width="28.61" height="12.0" fill="#3178C6"/>
+    <rect x="420.49" y="66.0" width="26.82" height="12.0" fill="#E34C26"/>
+    <rect x="447.31" y="66.0" width="5.81" height="12.0" fill="#F1E05A"/>
     <rect x="453.12" y="66.0" width="17.88" height="12.0" fill="#64748B"/>
   </g>
   <g class="anim-fade" style="animation-delay:0ms">
     <circle cx="33" cy="100" r="5" fill="#3572A5"/>
     <text x="46" y="104" class="label c-text">Python</text>
-    <text x="232" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#94A3B8">48.4%</text>
+    <text x="232" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#94A3B8">48.3%</text>
   </g>
   <g class="anim-fade" style="animation-delay:65ms">
     <circle cx="265" cy="100" r="5" fill="#A97BFF"/>
@@ -91,7 +91,7 @@
   <g class="anim-fade" style="animation-delay:260ms">
     <circle cx="33" cy="156" r="5" fill="#F1E05A"/>
     <text x="46" y="160" class="label c-text">JavaScript</text>
-    <text x="232" y="160" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#94A3B8">1.2%</text>
+    <text x="232" y="160" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#94A3B8">1.3%</text>
   </g>
   <g class="anim-fade" style="animation-delay:325ms">
     <circle cx="265" cy="156" r="5" fill="#64748B"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="subish345 Activity Graph">
   <title>subish345 Activity Graph</title>
-  <desc>Daily Contributions · Last 30 Days. 30d total: 52 · Active days: 12 · Peak: 10/day</desc>
+  <desc>Daily Contributions · Last 30 Days. 30d total: 48 · Active days: 11 · Peak: 10/day</desc>
   <defs>
     <linearGradient id="activity-light-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0891B2"/>
@@ -69,27 +69,26 @@
   <text x="46.0" y="137.5" text-anchor="end" class="dim">6</text>
   <line x1="56.0" y1="68.0" x2="964.0" y2="68.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
   <text x="46.0" y="71.5" text-anchor="end" class="dim">12</text>
-  <path d="M 56.0 200.0 L 56.0 156.0 L 87.3 90.0 L 118.6 200.0 L 149.9 200.0 L 181.2 189.0 L 212.6 200.0 L 243.9 200.0 L 275.2 200.0 L 306.5 200.0 L 337.8 200.0 L 369.1 200.0 L 400.4 200.0 L 431.7 200.0 L 463.0 200.0 L 494.3 200.0 L 525.7 200.0 L 557.0 156.0 L 588.3 178.0 L 619.6 189.0 L 650.9 200.0 L 682.2 200.0 L 713.5 200.0 L 744.8 200.0 L 776.1 200.0 L 807.4 134.0 L 838.8 178.0 L 870.1 145.0 L 901.4 178.0 L 932.7 90.0 L 964.0 145.0 L 964.0 200.0 Z" fill="url(#activity-light-area)"/>
-  <path d="M 56.0 156.0 L 87.3 90.0 L 118.6 200.0 L 149.9 200.0 L 181.2 189.0 L 212.6 200.0 L 243.9 200.0 L 275.2 200.0 L 306.5 200.0 L 337.8 200.0 L 369.1 200.0 L 400.4 200.0 L 431.7 200.0 L 463.0 200.0 L 494.3 200.0 L 525.7 200.0 L 557.0 156.0 L 588.3 178.0 L 619.6 189.0 L 650.9 200.0 L 682.2 200.0 L 713.5 200.0 L 744.8 200.0 L 776.1 200.0 L 807.4 134.0 L 838.8 178.0 L 870.1 145.0 L 901.4 178.0 L 932.7 90.0 L 964.0 145.0" fill="none" stroke="url(#activity-light-accent)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" class="anim-line"/>
-  <circle cx="56.0" cy="156.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-11-28: 4</title></circle>
-  <circle cx="87.3" cy="90.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-11-29: 10</title></circle>
-  <circle cx="181.2" cy="189.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-02: 1</title></circle>
-  <circle cx="557.0" cy="156.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-14: 4</title></circle>
-  <circle cx="588.3" cy="178.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-15: 2</title></circle>
-  <circle cx="619.6" cy="189.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-16: 1</title></circle>
-  <circle cx="807.4" cy="134.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-22: 6</title></circle>
-  <circle cx="838.8" cy="178.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-23: 2</title></circle>
-  <circle cx="870.1" cy="145.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-24: 5</title></circle>
-  <circle cx="901.4" cy="178.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-25: 2</title></circle>
-  <circle cx="932.7" cy="90.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-26: 10</title></circle>
-  <circle cx="964.0" cy="145.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-27: 5</title></circle>
-  <text x="56.0" y="220.0" text-anchor="start" class="dim">Nov 28</text>
-  <text x="212.6" y="220.0" text-anchor="middle" class="dim">Dec 03</text>
-  <text x="369.1" y="220.0" text-anchor="middle" class="dim">Dec 08</text>
-  <text x="525.7" y="220.0" text-anchor="middle" class="dim">Dec 13</text>
-  <text x="682.2" y="220.0" text-anchor="middle" class="dim">Dec 18</text>
-  <text x="838.8" y="220.0" text-anchor="middle" class="dim">Dec 23</text>
-  <text x="964.0" y="220.0" text-anchor="end" class="dim">Dec 27</text>
-  <text x="26" y="244" class="dim">Updated 2026-12-27 UTC · Hover points for exact daily counts</text>
-  <text x="974" y="244" text-anchor="end" class="dim c-accent">30d total: 52 · Active days: 12 · Peak: 10/day</text>
+  <path d="M 56.0 200.0 L 56.0 90.0 L 87.3 200.0 L 118.6 200.0 L 149.9 189.0 L 181.2 200.0 L 212.6 200.0 L 243.9 200.0 L 275.2 200.0 L 306.5 200.0 L 337.8 200.0 L 369.1 200.0 L 400.4 200.0 L 431.7 200.0 L 463.0 200.0 L 494.3 200.0 L 525.7 156.0 L 557.0 178.0 L 588.3 189.0 L 619.6 200.0 L 650.9 200.0 L 682.2 200.0 L 713.5 200.0 L 744.8 200.0 L 776.1 134.0 L 807.4 178.0 L 838.8 145.0 L 870.1 178.0 L 901.4 90.0 L 932.7 145.0 L 964.0 200.0 L 964.0 200.0 Z" fill="url(#activity-light-area)"/>
+  <path d="M 56.0 90.0 L 87.3 200.0 L 118.6 200.0 L 149.9 189.0 L 181.2 200.0 L 212.6 200.0 L 243.9 200.0 L 275.2 200.0 L 306.5 200.0 L 337.8 200.0 L 369.1 200.0 L 400.4 200.0 L 431.7 200.0 L 463.0 200.0 L 494.3 200.0 L 525.7 156.0 L 557.0 178.0 L 588.3 189.0 L 619.6 200.0 L 650.9 200.0 L 682.2 200.0 L 713.5 200.0 L 744.8 200.0 L 776.1 134.0 L 807.4 178.0 L 838.8 145.0 L 870.1 178.0 L 901.4 90.0 L 932.7 145.0 L 964.0 200.0" fill="none" stroke="url(#activity-light-accent)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" class="anim-line"/>
+  <circle cx="56.0" cy="90.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-11-29: 10</title></circle>
+  <circle cx="149.9" cy="189.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-02: 1</title></circle>
+  <circle cx="525.7" cy="156.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-14: 4</title></circle>
+  <circle cx="557.0" cy="178.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-15: 2</title></circle>
+  <circle cx="588.3" cy="189.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-16: 1</title></circle>
+  <circle cx="776.1" cy="134.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-22: 6</title></circle>
+  <circle cx="807.4" cy="178.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-23: 2</title></circle>
+  <circle cx="838.8" cy="145.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-24: 5</title></circle>
+  <circle cx="870.1" cy="178.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-25: 2</title></circle>
+  <circle cx="901.4" cy="90.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-26: 10</title></circle>
+  <circle cx="932.7" cy="145.0" r="4.2" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"><title>2026-12-27: 5</title></circle>
+  <text x="56.0" y="220.0" text-anchor="start" class="dim">Nov 29</text>
+  <text x="212.6" y="220.0" text-anchor="middle" class="dim">Dec 04</text>
+  <text x="369.1" y="220.0" text-anchor="middle" class="dim">Dec 09</text>
+  <text x="525.7" y="220.0" text-anchor="middle" class="dim">Dec 14</text>
+  <text x="682.2" y="220.0" text-anchor="middle" class="dim">Dec 19</text>
+  <text x="838.8" y="220.0" text-anchor="middle" class="dim">Dec 24</text>
+  <text x="964.0" y="220.0" text-anchor="end" class="dim">Dec 28</text>
+  <text x="26" y="244" class="dim">Updated 2026-12-28 UTC · Hover points for exact daily counts</text>
+  <text x="974" y="244" text-anchor="end" class="dim c-accent">30d total: 48 · Active days: 11 · Peak: 10/day</text>
 </svg>

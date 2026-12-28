@@ -81,7 +81,7 @@
   <g class="anim-fade" style="animation-delay:280ms">
     <g transform="translate(24, 151) scale(0.88)" fill="#22D3EE"><path d="M10.561 8.073a6.005 6.005 0 0 1 3.432 5.142.75.75 0 1 1-1.498.07 4.5 4.5 0 0 0-8.99 0 .75.75 0 0 1-1.498-.07 6.004 6.004 0 0 1 3.431-5.142 3.999 3.999 0 1 1 5.123 0Z"/></g>
     <text x="46" y="162" class="label">Followers / Following</text>
-    <text x="318" y="162" text-anchor="end" class="value">4 / 10</text>
+    <text x="318" y="162" text-anchor="end" class="value">5 / 10</text>
   </g>
   <g transform="translate(405, 114)">
     <g class="anim-pulse">
@@ -92,5 +92,5 @@
       <text x="0" y="59" text-anchor="middle" class="dim">Active 26d</text>
     </g>
   </g>
-  <text x="24" y="194" class="dim">GRAPHQL · Updated 2026-12-27 UTC</text>
+  <text x="24" y="194" class="dim">GRAPHQL · Updated 2026-12-28 UTC</text>
 </svg>

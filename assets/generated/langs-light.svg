@@ -61,42 +61,42 @@
   <clipPath id="langs-light-bar-clip"><rect x="24.0" y="66.0" width="447.0" height="12.0" rx="6"/></clipPath>
   <rect x="24.0" y="66.0" width="447.0" height="12.0" rx="6" fill="#E2E8F0"/>
   <g clip-path="url(#langs-light-bar-clip)" class="anim-bar">
-    <rect x="24.00" y="66.0" width="215.90" height="12.0" fill="#3572A5"/>
-    <rect x="239.90" y="66.0" width="151.98" height="12.0" fill="#A97BFF"/>
-    <rect x="391.88" y="66.0" width="28.61" height="12.0" fill="#3178C6"/>
-    <rect x="420.49" y="66.0" width="26.82" height="12.0" fill="#E34C26"/>
-    <rect x="447.31" y="66.0" width="5.81" height="12.0" fill="#F1E05A"/>
-    <rect x="453.12" y="66.0" width="17.88" height="12.0" fill="#64748B"/>
+    <rect x="24.00" y="66.0" width="224.39" height="12.0" fill="#A97BFF"/>
+    <rect x="248.39" y="66.0" width="157.34" height="12.0" fill="#3572A5"/>
+    <rect x="405.74" y="66.0" width="20.56" height="12.0" fill="#3178C6"/>
+    <rect x="426.30" y="66.0" width="19.67" height="12.0" fill="#E34C26"/>
+    <rect x="445.97" y="66.0" width="8.49" height="12.0" fill="#DEA584"/>
+    <rect x="454.46" y="66.0" width="16.54" height="12.0" fill="#64748B"/>
   </g>
   <g class="anim-fade" style="animation-delay:0ms">
-    <circle cx="33" cy="100" r="5" fill="#3572A5"/>
-    <text x="46" y="104" class="label c-text">Python</text>
-    <text x="232" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">48.3%</text>
+    <circle cx="33" cy="100" r="5" fill="#A97BFF"/>
+    <text x="46" y="104" class="label c-text">Kotlin</text>
+    <text x="232" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">50.2%</text>
   </g>
   <g class="anim-fade" style="animation-delay:65ms">
-    <circle cx="265" cy="100" r="5" fill="#A97BFF"/>
-    <text x="278" y="104" class="label c-text">Kotlin</text>
-    <text x="464" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">34.0%</text>
+    <circle cx="265" cy="100" r="5" fill="#3572A5"/>
+    <text x="278" y="104" class="label c-text">Python</text>
+    <text x="464" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">35.2%</text>
   </g>
   <g class="anim-fade" style="animation-delay:130ms">
     <circle cx="33" cy="128" r="5" fill="#3178C6"/>
     <text x="46" y="132" class="label c-text">TypeScript</text>
-    <text x="232" y="132" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">6.4%</text>
+    <text x="232" y="132" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">4.6%</text>
   </g>
   <g class="anim-fade" style="animation-delay:195ms">
     <circle cx="265" cy="128" r="5" fill="#E34C26"/>
     <text x="278" y="132" class="label c-text">HTML</text>
-    <text x="464" y="132" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">6.0%</text>
+    <text x="464" y="132" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">4.4%</text>
   </g>
   <g class="anim-fade" style="animation-delay:260ms">
-    <circle cx="33" cy="156" r="5" fill="#F1E05A"/>
-    <text x="46" y="160" class="label c-text">JavaScript</text>
-    <text x="232" y="160" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">1.3%</text>
+    <circle cx="33" cy="156" r="5" fill="#DEA584"/>
+    <text x="46" y="160" class="label c-text">Rust</text>
+    <text x="232" y="160" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">1.9%</text>
   </g>
   <g class="anim-fade" style="animation-delay:325ms">
     <circle cx="265" cy="156" r="5" fill="#64748B"/>
     <text x="278" y="160" class="label c-text">Other</text>
-    <text x="464" y="160" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">4.0%</text>
+    <text x="464" y="160" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#475569">3.7%</text>
   </g>
   <text x="24" y="194" class="dim">Share of detected codebase bytes · 16 original public repos</text>
 </svg>

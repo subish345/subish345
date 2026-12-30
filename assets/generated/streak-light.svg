@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="210" viewBox="0 0 495 210" role="img" aria-label="subish345 Coding Streak">
   <title>subish345 Coding Streak</title>
-  <desc>Streak summary for subish345: Active 27 of 365 days · Updated 2026-12-29 UTC</desc>
+  <desc>Streak summary for subish345: Active 26 of 365 days · Updated 2026-12-30 UTC</desc>
   <defs>
     <linearGradient id="streak-light-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0891B2"/>
@@ -62,7 +62,7 @@
   <line x1="327" y1="62" x2="327" y2="168" stroke="#CBD5E1" stroke-width="1"/>
   <g transform="translate(88, 114)">
     <g class="anim-fade">
-      <text x="0" y="-2" text-anchor="middle" class="mono" font-size="27" font-weight="800" fill="#0F172A">82</text>
+      <text x="0" y="-2" text-anchor="middle" class="mono" font-size="27" font-weight="800" fill="#0F172A">92</text>
       <text x="0" y="20" text-anchor="middle" class="label c-accent">Total Contribs</text>
       <text x="0" y="36" text-anchor="middle" class="dim">Dec 2025 – Dec 2026</text>
     </g>
@@ -70,17 +70,17 @@
   <g transform="translate(247.5, 108)">
     <g class="anim-pulse">
       <circle cx="0" cy="-4" r="34" fill="#F1F5F9" stroke="url(#streak-light-accent)" stroke-width="3.5"/>
-      <text x="0" y="4" text-anchor="middle" class="mono" font-size="22" font-weight="800" fill="#0F172A">1</text>
+      <text x="0" y="4" text-anchor="middle" class="mono" font-size="22" font-weight="800" fill="#0F172A">2</text>
       <text x="0" y="44" text-anchor="middle" class="label c-text" font-weight="700">Current Streak</text>
-      <text x="0" y="58" text-anchor="middle" class="dim">Dec 29</text>
+      <text x="0" y="58" text-anchor="middle" class="dim">Dec 29 – Dec 30, 2026</text>
     </g>
   </g>
   <g transform="translate(407, 114)">
     <g class="anim-fade" style="animation-delay:120ms">
-      <text x="0" y="-2" text-anchor="middle" class="mono" font-size="27" font-weight="800" fill="#0F172A">6d</text>
+      <text x="0" y="-2" text-anchor="middle" class="mono" font-size="27" font-weight="800" fill="#0F172A">3d</text>
       <text x="0" y="20" text-anchor="middle" class="label c-accent-alt">Longest Streak</text>
-      <text x="0" y="36" text-anchor="middle" class="dim">Dec 22 – Dec 27, 2026</text>
+      <text x="0" y="36" text-anchor="middle" class="dim">Dec 14 – Dec 16, 2026</text>
     </g>
   </g>
-  <text x="24" y="194" class="dim">Active 27 of 365 days · Updated 2026-12-29 UTC</text>
+  <text x="24" y="194" class="dim">Active 26 of 365 days · Updated 2026-12-30 UTC</text>
 </svg>

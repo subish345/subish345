@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="210" viewBox="0 0 495 210" role="img" aria-label="Daily Build Note for subish345">
   <title>Daily Build Note for subish345</title>
-  <desc>Clear boundaries and honest errors outlast clever abstractions every time. — Engineering Note · Reliability</desc>
+  <desc>Small, shippable slices beat grand architectures trapped in a draft branch. — Build Ethos · Shipping</desc>
   <defs>
     <linearGradient id="quote-light-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0891B2"/>
@@ -55,15 +55,15 @@
   <text x="24" y="34" class="title"><tspan fill="#7C3AED" class="mono">&gt;_</tspan> Daily Build Note</text>
   <g>
     <rect x="397" y="18" width="76" height="19" rx="9.5" fill="#F1F5F9" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="435.0" y="30.7" text-anchor="middle" class="badge" fill="#7C3AED">2026-12-31</text>
+    <text x="435.0" y="30.7" text-anchor="middle" class="badge" fill="#7C3AED">2027-01-01</text>
   </g>
   <line x1="24" y1="45" x2="471" y2="45" stroke="#CBD5E1" stroke-width="1"/>
   <text x="22" y="92" font-family="Georgia, serif" font-size="60" fill="#0891B2" fill-opacity="0.16">&#8220;</text>
   <text x="36" y="102" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#0F172A" class="anim-fade">
-    <tspan x="36" dy="0">Clear boundaries and honest errors outlast</tspan>
-    <tspan x="36" dy="22">clever abstractions every time.</tspan>
+    <tspan x="36" dy="0">Small, shippable slices beat grand</tspan>
+    <tspan x="36" dy="22">architectures trapped in a draft branch.</tspan>
   </text>
   <rect x="36" y="162" width="48" height="3" rx="1.5" fill="url(#quote-light-accent)"/>
-  <text x="96" y="168" class="mono" font-size="11" font-weight="600" fill="#0891B2">Engineering Note · Reliability</text>
+  <text x="96" y="168" class="mono" font-size="11" font-weight="600" fill="#0891B2">Build Ethos · Shipping</text>
   <text x="24" y="194" class="dim">Deterministic daily note · Rotates automatically each UTC day</text>
 </svg>
